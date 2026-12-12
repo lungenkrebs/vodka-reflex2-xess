@@ -76,6 +76,7 @@ The header always shows: VODKA version, patch state, DLL, `frame_warp`, and the 
 | `latewarp DLL: MISSING` | Menu `4`; THE FINALS must be in the Steam library |
 | F9 stays `frame warp calibrating` | Play (not menus), first person, move the mouse 1–2 s |
 | No `input age` line | `frame_warp` is off (menu `3`) or the patch is not installed |
+| Double edges around the character (third person) | Warp is a first-person feature (F7). The start script already caps it with `LARP_FRAME_WARP_MAX_DEG=1.2` and `LARP_FRAME_WARP_INPUT_DELAY_MS=8`; calmer: `0.8` / `15`. With XeSS FG off you can tell whether the FG itself ghosts |
 | Ghosting when turning fast | Try `frame_generator = dlss`, or turn the warp off for that session |
 | Steam download: "not available from this account" | Add THE FINALS to your Steam library (free), retry `4` |
 

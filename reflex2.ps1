@@ -181,6 +181,10 @@ function Start-Vodka($ctx, $warp) {
     }
     Set-Warp $ctx.Settings $warp
     $env:LARP_FRAME_WARP_WITH_FG = '1'
+    # Third-person double edges: aim a little behind the input and cap the warp angle.
+    # Calmer: 15 / 0.8. Remove the lines for the full effect (first person).
+    $env:LARP_FRAME_WARP_INPUT_DELAY_MS = '8'
+    $env:LARP_FRAME_WARP_MAX_DEG = '1.2'
     $launcher = Join-Path $ctx.Vodka 'vodka-launcher.exe'
     if (-not (Test-Path $launcher)) { throw "vodka-launcher.exe not found: $launcher" }
     Write-Host ("  frame_warp = {0}  -  starting VODKA..." -f $warp) -ForegroundColor Green
