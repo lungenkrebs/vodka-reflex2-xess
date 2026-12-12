@@ -22,10 +22,16 @@ if errorlevel 3 goto toggle
 if errorlevel 2 goto off
 if errorlevel 1 goto on
 :on
+color F0
+mode con: cols=110 lines=60
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0reflex2.ps1" start-on
+color 07
 goto end
 :off
+color F0
+mode con: cols=110 lines=60
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0reflex2.ps1" start-off
+color 07
 goto end
 :toggle
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0reflex2.ps1" toggle
