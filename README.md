@@ -25,11 +25,11 @@ With **DLSS** Frame Generation the warp already works in stock VODKA — no patc
 - Steam mobile app for the QR sign-in (one time)
 
 The patched runtime is built from VODKA's GPL source at commit `ad61e45734ef` plus the patch in
-this repository. See [SOURCE.md](SOURCE.md) and the [latest release](../../releases/latest).
+this repository. See [SOURCE.md](SOURCE.md) and the [latest release](https://github.com/lungenkrebs/vodka-reflex2-xess/releases/latest).
 
 ## Quick start
 
-0. **Download this repository** (green **Code** button → *Download ZIP*) and extract it anywhere.
+0. **Download this repository** (green **Code** button -> *Download ZIP*) and extract it anywhere.
 1. Install VODKA 0.7.0 and start it once (so `%APPDATA%\app.skuza.vodka\launcher-config.json` exists).
 2. Double-click **`Reflex2.cmd`**.
 3. Choose **`1` — Play with Reflex 2**.
@@ -55,7 +55,7 @@ The header always shows: VODKA version, patch state, DLL, `frame_warp`, and the 
 ## How to see that it works
 
 - **F9**: `Reflex 2 (NGX)` with `input age`; with warp ~10–25 ms, otherwise roughly one frame
-  (30 fps → ~35–50 ms).
+  (30 fps -> ~35–50 ms).
 - **First person** (F7) and **mouse look**; calibration takes 1–2 seconds of real camera movement.
 - While turning fast, a smeared strip appears at the screen edge — that is the warp.
 - FPS do **not** change (30 fps stays 33.3 ms); the warp reduces camera latency, not frame time.
